@@ -1,0 +1,47 @@
+name: Bug report
+description: The module did something you didn't expect, or failed with an error.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Please first check the module's latest release and the
+        open issues. Remove project IDs, emails, billing accounts and other private data
+        before posting.
+  - type: input
+    id: module-version
+    attributes:
+      label: Module version
+      placeholder: "1.2.3"
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: Terraform and provider versions
+      description: Output of `terraform version`.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: config
+    attributes:
+      label: Module block
+      description: The smallest module block that shows the problem.
+      render: hcl
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: The relevant part of the plan, or the exact error.
+      render: text
+    validations:
+      required: true
