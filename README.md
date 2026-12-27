@@ -15,14 +15,14 @@ Google supports both Cloud Build repositories (2nd gen) and
 [Developer Connect](https://cloud.google.com/developer-connect/docs/overview)
 for connecting repositories to Cloud Build. Only 1st gen is legacy.
 
-* **This module (2nd gen)** connects GitHub only. It's the one to use for
-  manual, Pub/Sub or webhook triggers on a connected repository, which
-  Developer Connect repositories don't support.
+* **This module (2nd gen)** is the one to use for manual, Pub/Sub or webhook
+  triggers on a connected repository, which Developer Connect repositories
+  don't support.
 * **[`altissimo-hq/developer-connect/google`](https://registry.terraform.io/modules/altissimo-hq/developer-connect/google)**
-  also connects GitLab and Bitbucket, and Firebase App Hosting uses the same
-  connections. It's what Altissimo uses for new setups.
+  makes connections that Firebase App Hosting can use as well as Cloud Build.
+  It's what Altissimo uses for new setups.
 
-Both are maintained. The two use different GitHub Apps, so installing one
+Both modules connect GitHub only, and both are maintained. The two use different GitHub Apps, so installing one
 doesn't install the other.
 
 ## Before the first apply
