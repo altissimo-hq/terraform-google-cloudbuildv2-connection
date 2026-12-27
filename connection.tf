@@ -11,4 +11,17 @@ resource "google_cloudbuildv2_connection" "github" {
       oauth_token_secret_version = local.oauth_token_secret_version
     }
   }
+
+  lifecycle {
+    precondition {
+      condition     = local.region != null
+      error_message = "Set region, or a region on the google provider: Cloud Build connections are regional."
+    }
+  }
+
+  # The secret is referenced by name, so Terraform can't see that the
+  # connection needs the service agent's access to it first.
+  depends_on = [
+    google_secret_manager_secret_iam_member.clouduild_github_auth_token,
+  ]
 }

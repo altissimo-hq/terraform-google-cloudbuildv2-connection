@@ -25,7 +25,7 @@ variable "github_connection_name" {
 }
 
 variable "github_login" {
-  description = "GitHub login of the user or organization that owns the repositories"
+  description = "GitHub login of the user or organization that owns the repositories (the repositories are https://github.com/<github_login>/<name>)"
   type        = string
 }
 
@@ -47,9 +47,9 @@ variable "project" {
 }
 
 variable "region" {
-  description = "Region of the Cloud Build v2 Connection to GitHub"
+  description = "Region of the Cloud Build v2 Connection to GitHub (e.g. us-central1). Defaults to the google provider's region; one of the two must be set."
   type        = string
-  default     = ""
+  default     = null
 }
 
 variable "repositories" {
