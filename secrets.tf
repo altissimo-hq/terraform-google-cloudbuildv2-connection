@@ -17,7 +17,7 @@ resource "google_secret_manager_secret" "github_auth_token" {
   }
 }
 
-# Retreive the Project ID of the Cloud Build Service Acccount
+# Look up the project number for the Cloud Build service agent
 data "google_project" "project" {
   project_id = var.project
 }
@@ -29,11 +29,4 @@ resource "google_secret_manager_secret_iam_member" "clouduild_github_auth_token"
   secret_id = google_secret_manager_secret.github_auth_token[0].secret_id
   role      = "roles/secretmanager.secretAccessor"
   member    = "serviceAccount:service-${data.google_project.project.number}@gcp-sa-cloudbuild.iam.gserviceaccount.com"
-}
-
-# Retrieve the value of the Secret Manager Secret Version
-data "google_secret_manager_secret_version" "github_auth_token" {
-  count   = var.create_secret ? 1 : 0
-  project = local.secret_project
-  secret  = google_secret_manager_secret.github_auth_token[0].secret_id
 }

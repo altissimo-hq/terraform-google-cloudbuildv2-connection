@@ -4,7 +4,6 @@ formatter: "markdown"  # this is required
 version: ""
 
 header-from: HEADER.md
-footer-from: FOOTER.md
 
 recursive:
   enabled: false
