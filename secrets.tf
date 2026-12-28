@@ -8,13 +8,16 @@ resource "google_secret_manager_secret" "github_auth_token" {
     auto {}
   }
 
-  labels = {
-    created-by       = "terraform"
-    publisher        = "altissimo-hq"
-    terraform-module = "terraform-google-cloudbuildv2-connection"
-    service          = "github"
-    type             = "oauth-token"
-  }
+  labels = merge(
+    {
+      created-by       = "terraform"
+      publisher        = "altissimo-hq"
+      terraform-module = "terraform-google-cloudbuildv2-connection"
+      service          = "github"
+      type             = "oauth-token"
+    },
+    var.secret_labels,
+  )
 }
 
 # Look up the project number for the Cloud Build service agent

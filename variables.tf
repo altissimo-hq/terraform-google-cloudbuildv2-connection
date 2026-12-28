@@ -58,6 +58,12 @@ variable "repositories" {
   default     = []
 }
 
+variable "secret_labels" {
+  description = "Optional labels to merge onto the Secret Manager secret created when create_secret is true (overrides the module's default labels on matching keys)"
+  type        = map(string)
+  default     = {}
+}
+
 variable "secret_project" {
   description = "Google Project ID in which the GitHub OAuth Token Secret is stored"
   type        = string

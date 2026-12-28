@@ -110,14 +110,12 @@ and remove this module once the new triggers have built. The steps are in the
 | ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.3 |
 | <a name="requirement_google"></a> [google](#requirement\_google) | >= 6.0 |
-| <a name="requirement_google-beta"></a> [google-beta](#requirement\_google-beta) | >= 6.0 |
 
 ## Providers
 
 | Name | Version |
 | ---- | ------- |
 | <a name="provider_google"></a> [google](#provider\_google) | >= 6.0 |
-| <a name="provider_google-beta"></a> [google-beta](#provider\_google-beta) | >= 6.0 |
 
 ## Modules
 
@@ -127,8 +125,8 @@ No modules.
 
 | Name | Type |
 | ---- | ---- |
-| [google-beta_google_cloudbuildv2_connection.github](https://registry.terraform.io/providers/hashicorp/google-beta/latest/docs/resources/google_cloudbuildv2_connection) | resource |
-| [google-beta_google_cloudbuildv2_repository.repositories](https://registry.terraform.io/providers/hashicorp/google-beta/latest/docs/resources/google_cloudbuildv2_repository) | resource |
+| [google_cloudbuildv2_connection.github](https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/cloudbuildv2_connection) | resource |
+| [google_cloudbuildv2_repository.repositories](https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/cloudbuildv2_repository) | resource |
 | [google_secret_manager_secret.github_auth_token](https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/secret_manager_secret) | resource |
 | [google_secret_manager_secret_iam_member.clouduild_github_auth_token](https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/secret_manager_secret_iam_member) | resource |
 | [google_client_config.current](https://registry.terraform.io/providers/hashicorp/google/latest/docs/data-sources/client_config) | data source |
@@ -147,14 +145,18 @@ No modules.
 | <a name="input_oauth_token_secret_version"></a> [oauth\_token\_secret\_version](#input\_oauth\_token\_secret\_version) | Secret Version ID of the GitHub OAuth Token | `string` | `"latest"` | no |
 | <a name="input_region"></a> [region](#input\_region) | Region of the Cloud Build v2 Connection to GitHub (e.g. us-central1). Defaults to the google provider's region; one of the two must be set. | `string` | `null` | no |
 | <a name="input_repositories"></a> [repositories](#input\_repositories) | List of GitHub repositories to create Cloud Build v2 Repositories for | `list(string)` | `[]` | no |
+| <a name="input_secret_labels"></a> [secret\_labels](#input\_secret\_labels) | Optional labels to merge onto the Secret Manager secret created when create\_secret is true (overrides the module's default labels on matching keys) | `map(string)` | `{}` | no |
 | <a name="input_secret_project"></a> [secret\_project](#input\_secret\_project) | Google Project ID in which the GitHub OAuth Token Secret is stored | `string` | `null` | no |
 
 ## Outputs
 
 | Name | Description |
 | ---- | ----------- |
+| <a name="output_connection_id"></a> [connection\_id](#output\_connection\_id) | Cloud Build v2 connection name (short ID) |
+| <a name="output_connection_name"></a> [connection\_name](#output\_connection\_name) | Full resource name of the Cloud Build v2 connection |
 | <a name="output_oauth_token_secret_version"></a> [oauth\_token\_secret\_version](#output\_oauth\_token\_secret\_version) | Secret Version ID of the GitHub OAuth Token |
 | <a name="output_repository_ids"></a> [repository\_ids](#output\_repository\_ids) | Map of Cloud Build v2 Repositories |
+| <a name="output_service_agent_email"></a> [service\_agent\_email](#output\_service\_agent\_email) | Email of the Cloud Build service agent, which needs secretAccessor on the token secret |
 <!-- END_TF_DOCS -->
 
 ## Using this module with an AI agent
