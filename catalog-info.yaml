@@ -1,5 +1,3 @@
-# Describes this module to Backstage (https://backstage.altissimo.io), which
-# discovers it hourly. Same shape as altissimo-hq/backstage's catalog-info.yaml.
 apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
