@@ -1,7 +1,6 @@
 # Create Cloud Build v2 Repositories
 resource "google_cloudbuildv2_repository" "repositories" {
   for_each = toset(var.repositories)
-  provider = google-beta
   name     = each.key
   project  = var.project
   location = local.region

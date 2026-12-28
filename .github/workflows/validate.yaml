@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: hashicorp/setup-terraform@v4
-      - name: Pin google/google-beta provider version for this run
+      - name: Pin google provider version for this run
         run: |
           if [ "${{ matrix.google_version }}" = "latest" ]; then
             CONSTRAINT="> 0"
@@ -36,10 +36,6 @@ jobs:
             required_providers {
               google = {
                 source  = "hashicorp/google"
-                version = "${CONSTRAINT}"
-              }
-              google-beta = {
-                source  = "hashicorp/google-beta"
                 version = "${CONSTRAINT}"
               }
             }
