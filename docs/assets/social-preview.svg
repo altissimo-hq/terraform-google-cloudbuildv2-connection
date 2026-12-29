@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640"
+  width="1280" height="640" role="img" aria-labelledby="sp-title sp-desc">
+  <title id="sp-title">terraform-google-cloudbuildv2-connection — altissimo-hq/terraform-google-cloudbuildv2-connection</title>
+  <desc id="sp-desc">GitHub social preview card for altissimo-hq/terraform-google-cloudbuildv2-connection: Create Google Cloud Build v2 GitHub connections and linked repositories</desc>
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#6d28d9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="emblem-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4c1d95" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#1e1b4b" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="emblem-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c4b5fd"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <style>
+      .eyebrow { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-weight: 600; fill: #a78bfa; letter-spacing: 0.08em; }
+      .title { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-weight: 800; fill: #f8fafc; letter-spacing: -0.02em; }
+      .subtitle { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-weight: 400; fill: #cbd5e1; }
+      .tagline { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-weight: 500; fill: #94a3b8; }
+      .footer { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-weight: 500; fill: #64748b; }
+      .pill { fill: #1e293b; stroke: #334155; stroke-width: 1.5; }
+      .pill-accent { fill: #2e1065; stroke: #8b5cf6; stroke-width: 1.5; }
+      .pill-text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 16px; font-weight: 600; fill: #e2e8f0; }
+      .pill-text-accent {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 16px; font-weight: 600; fill: #c4b5fd;
+      }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="640" fill="url(#bg-grad)"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+  <rect width="1280" height="640" fill="url(#glow)"/>
+
+  <!-- Subtle frame accent -->
+  <rect x="28" y="28" width="1224" height="584" rx="20"
+    fill="none" stroke="#334155" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Left Content -->
+  <text x="92" y="148" class="eyebrow" style="font-size:18px">ALTISSIMO · TERRAFORM MODULE</text>
+  <text x="92" y="212" class="title" style="font-size:52px">terraform-google-</text>
+  <text x="92" y="272" class="title" style="font-size:52px">cloudbuildv2-connection</text>
+  <text x="92" y="314" class="subtitle" style="font-size:25px">Create Google Cloud Build v2 GitHub connections and linked</text>
+  <text x="92" y="348" class="subtitle" style="font-size:25px">repositories</text>
+
+  <!-- Pill Row -->
+  <rect x="92" y="386" width="209" height="42" rx="21" class="pill-accent"/>
+  <text x="196.5" y="413" text-anchor="middle" class="pill-text-accent">Terraform Registry</text>
+  <rect x="313" y="386" width="180" height="42" rx="21" class="pill"/>
+  <text x="403.0" y="413" text-anchor="middle" class="pill-text">Terraform &gt;=1.3</text>
+  <rect x="505" y="386" width="171" height="42" rx="21" class="pill"/>
+  <text x="590.5" y="413" text-anchor="middle" class="pill-text">Cloud Build v2</text>
+
+  <!-- Footer -->
+  <text x="92" y="522" class="tagline" style="font-size:18px">registry.terraform.io/modules/altissimo-hq/cloudbuildv2-connection/google</text>
+  <text x="92" y="552" class="footer" style="font-size:16px">github.com/altissimo-hq/terraform-google-cloudbuildv2-connection  ·  GPL-3.0</text>
+
+  <!-- Right Emblem (terraform) -->
+  <g transform="translate(880, 148)">
+    <circle cx="150" cy="160" r="148" fill="none" stroke="#8b5cf6" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="6 8"/>
+    <circle cx="150" cy="160" r="118" fill="none" stroke="#c4b5fd" stroke-opacity="0.24" stroke-width="1.5"/>
+    <circle cx="28" cy="90" r="7.5" fill="#a78bfa"/>
+    <circle cx="272" cy="90" r="7.5" fill="#38bdf8"/>
+    <circle cx="272" cy="230" r="7.5" fill="#34d399"/>
+    <circle cx="28" cy="230" r="7.5" fill="#a78bfa"/>
+    <polygon points="84,74 136,104 136,164 84,134" fill="#7c3aed" stroke="#ddd6fe" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="144,109 196,139 196,199 144,169" fill="#7c3aed" stroke="#ddd6fe" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="204,139 256,109 256,169 204,199" fill="url(#emblem-fill)" stroke="url(#emblem-stroke)" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="144,179 196,209 196,269 144,239" fill="#4c1d95" stroke="#c4b5fd" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+</svg>
